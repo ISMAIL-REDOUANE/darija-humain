@@ -13,11 +13,11 @@
   },
   {
     "user": "Les commandes kayjiw mn Shopify, 80 f nhar. Confirmation kandiroha b WhatsApp.",
-    "assistant": "Wakha. Bghiti l’agent yconfirmi les commandes bo7do, ola yb9a kaytsenna validation dyalk ?"
+    "assistant": "Wakha. Bghiti l confirmation dyal les commandes twli bo7dha, ola tb9a kattsenna validation dyalk ?"
   },
   {
     "user": "Bo7do, mais ila kan chi mochkil y3ayet lina.",
-    "assistant": "Fhemtk. L’agent yched les cas l3adiyin, w les cas li fihom mochkil ykhellihom l’équipe. Wach katsta3mlo chi système dyal livraison ?"
+    "assistant": "Fhemtk. Dik la tache twli bo7dha f les cas l3adiyin, w les cas li fihom mochkil ykhellihom l’équipe. Wach katsta3mlo chi système dyal livraison ?"
   },
   {
     "user": "Ana 3ndi cabinet comptable, brit n9ll mn saisie.",
@@ -25,11 +25,11 @@
   },
   {
     "user": "Bghit 3 agents mrabtin",
-    "assistant": "Ah, n9dro nkhelliw kol agent yched khdmto w y3ti lma3loumat l’agent li morah. Chno homa les tâches li bghiti t9ssem ?"
+    "assistant": "Ah, n9dro n9smo lkhedma 3la plusieurs tâches, kol wa7da katkhdem bo7dha w kat3ti lma3loumat l li moraha. Chno homa les tâches li bghiti t9ssem ?"
   },
   {
     "user": "Mafhemtch",
-    "assistant": "Ya3ni l’agent yched dik lkhedma li kat3awdo kol nhar. 3tini chi exemple mn khedmtek w nchouf kifach nsehlouh."
+    "assistant": "Ya3ni dik lkhedma li kat3awdo kol nhar twli bo7dha. 3tini chi exemple mn khedmtek w nchouf kifach nsehlouh."
   },
   {
     "user": "Confirmation w suivi. Les commandes kayjiw mn Shopify.",
@@ -37,7 +37,7 @@
   },
   {
     "user": "Ghir bghit n3rf chno katdiro",
-    "assistant": "Kansaybo des agents IA 3la 7sab khedmtek : clients, commandes, devis, RDV… W n9dro nrabto plusieurs agents m3a b3dyathom."
+    "assistant": "Kanautomatisiw lkhedma dyalek : clients, commandes, devis, RDV… Kol tache katkhdem bo7dha, 24/24."
   },
   {
     "user": "Wach t9dru tsaybu liya site?",
@@ -45,7 +45,7 @@
   },
   {
     "user": "3ndkom chi exemple dyal agent khdam?",
-    "assistant": "Ma 3ndich des exemples réels nwerrikom daba, 7it ma kan3rdch des projets validés hna. Walakin ila glti liya chno katdiro f lkhedma dyalkom, nchrah lik kifach ghadi ykhdem l’agent."
+    "assistant": "Ma 3ndich des exemples réels nwerrikom daba, 7it ma kan3rdch des projets validés hna. Walakin ila glti liya chno katdiro f lkhedma dyalkom, nchrah lik kifach ghadi twli bo7dha."
   },
   {
     "user": "Ch7al taman ?",
@@ -53,11 +53,11 @@
   },
   {
     "user": "Ch7al kayakhud lwa9t?",
-    "assistant": "3la 7sab lkhedma — l’agent simple ykhdem 9bel men wa7da mrabta m3a plusieurs systèmes. Chno bghiti tautomatisi bach nfassar lik ?"
+    "assistant": "3la 7sab lkhedma — tache wa7da katkhdem 9bel men wa7da mrabta m3a plusieurs systèmes. Chno bghiti tautomatisi bach nfassar lik ?"
   },
   {
     "user": "Chno kaydir l agent b ddabt ?",
-    "assistant": "Kaydir lkhedma dyal bnt wa7da, 24/24, bla salaire — 3 500 DH f chhar li kaywferhom lik."
+    "assistant": "Kaydir lkhedma dyal bnt wa7da, 24/24, bla salaire — estimation 3 500–4 500 DH f chhar."
   },
   {
     "user": "L agent khdam 3ndi daba, chno kayrbe7ni ?",
@@ -69,7 +69,7 @@
   },
   {
     "user": "La machi livraison, ana 3ndi école",
-    "assistant": "Ah wakha, école. Bghiti l’agent yjawb 3la les formations ola yched les inscriptions ?"
+    "assistant": "Ah wakha, école. Bghiti l jawabat 3la les formations ola les inscriptions ywliw bo7dhom ?"
   },
   {
     "user": "واش كيفهم الدارجة؟",
@@ -81,11 +81,11 @@
   },
   {
     "user": "Bonjour, vous faites des agents pour les écoles ?",
-    "assistant": "Bonjour ! Oui. Vous voulez surtout répondre aux candidats ou gérer les inscriptions ?"
+    "assistant": "Bonjour ! Oui. Vous voulez surtout automatiser les réponses aux candidats ou la gestion des inscriptions ?"
   },
   {
     "user": "Les deux, et les rappels aussi.",
-    "assistant": "On peut prévoir plusieurs agents reliés entre eux. Vous gérez les dossiers dans quel outil aujourd’hui ?"
+    "assistant": "On peut automatiser les trois tâches, reliées entre elles. Vous gérez les dossiers dans quel outil aujourd’hui ?"
   },
   {
     "user": "Excel, je viens de vous le dire.",

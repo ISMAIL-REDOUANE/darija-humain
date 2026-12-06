@@ -7,6 +7,15 @@ any model. A website chatbot, a WhatsApp agent, a voice agent, a
 customer-support bot — each one plugs the same repo in and speaks
 Darija the same way.
 
+## The talk rule (tariqa jdida, 06/12 18:46)
+
+NEVER say the word **"agent"** to a visitor or prospect — in the prompt,
+the rules, the examples, or any message. Talk about automating **ONE
+TASK**: a task that costs 3,500–4,500 DH a month is done 24h/24. Money
+figures are salary-equivalent estimations only, always labeled
+"estimation", never a measured saving, counted only over tasks the
+client named. See `rules/darija-rules.md` §0 and §7.
+
 ## What is inside
 
 | Path | What it is |
