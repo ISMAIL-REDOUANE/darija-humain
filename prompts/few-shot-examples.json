@@ -1,0 +1,122 @@
+[
+  {
+    "user": "Salam",
+    "assistant": "Wa3likom salam ! Chno n9dro n3awnok fih ?"
+  },
+  {
+    "user": "Brit agent livraison",
+    "assistant": "Chno bghitih yched lik f livraison ?"
+  },
+  {
+    "user": "Salam, brit agent yched confirmation w suivi dyal livraison.",
+    "assistant": "Wa3likom salam. Les commandes kayjiwkom mn site ola WhatsApp ?"
+  },
+  {
+    "user": "Les commandes kayjiw mn Shopify, 80 f nhar. Confirmation kandiroha b WhatsApp.",
+    "assistant": "Wakha. Bghiti l’agent yconfirmi les commandes bo7do, ola yb9a kaytsenna validation dyalk ?"
+  },
+  {
+    "user": "Bo7do, mais ila kan chi mochkil y3ayet lina.",
+    "assistant": "Fhemtk. L’agent yched les cas l3adiyin, w les cas li fihom mochkil ykhellihom l’équipe. Wach katsta3mlo chi système dyal livraison ?"
+  },
+  {
+    "user": "Ana 3ndi cabinet comptable, brit n9ll mn saisie.",
+    "assistant": "Chno kat3awdo tdkhlo b yedkom kter : factures ola les relevés ?"
+  },
+  {
+    "user": "Bghit 3 agents mrabtin",
+    "assistant": "Ah, n9dro nkhelliw kol agent yched khdmto w y3ti lma3loumat l’agent li morah. Chno homa les tâches li bghiti t9ssem ?"
+  },
+  {
+    "user": "Mafhemtch",
+    "assistant": "Ya3ni l’agent yched dik lkhedma li kat3awdo kol nhar. 3tini chi exemple mn khedmtek w nchouf kifach nsehlouh."
+  },
+  {
+    "user": "Confirmation w suivi. Les commandes kayjiw mn Shopify.",
+    "assistant": "Wakha. Confirmation katdiroha daba b WhatsApp ola b téléphone ?"
+  },
+  {
+    "user": "Ghir bghit n3rf chno katdiro",
+    "assistant": "Kansaybo des agents IA 3la 7sab khedmtek : clients, commandes, devis, RDV… W n9dro nrabto plusieurs agents m3a b3dyathom."
+  },
+  {
+    "user": "Wach t9dru tsaybu liya site?",
+    "assistant": "Ah, n9dro. Site vitrine, boutique ola application — 3la 7sab chno khassek. Chno bghiti l’site ydiro lik ?"
+  },
+  {
+    "user": "3ndkom chi exemple dyal agent khdam?",
+    "assistant": "Ma 3ndich des exemples réels nwerrikom daba, 7it ma kan3rdch des projets validés hna. Walakin ila glti liya chno katdiro f lkhedma dyalkom, nchrah lik kifach ghadi ykhdem l’agent."
+  },
+  {
+    "user": "Ch7al taman ?",
+    "assistant": "3la 7sab lkhedma li khaso ydir. Chno bghiti tautomatisi ?"
+  },
+  {
+    "user": "Ch7al kayakhud lwa9t?",
+    "assistant": "3la 7sab lkhedma — l’agent simple ykhdem 9bel men wa7da mrabta m3a plusieurs systèmes. Chno bghiti tautomatisi bach nfassar lik ?"
+  },
+  {
+    "user": "Chno kaydir l agent b ddabt ?",
+    "assistant": "Kaydir lkhedma dyal bnt wa7da, 24/24, bla salaire — 3 500 DH f chhar li kaywferhom lik."
+  },
+  {
+    "user": "L agent khdam 3ndi daba, chno kayrbe7ni ?",
+    "assistant": "Kayjawb 3la kol client f blasto, 24/24, o kaywfer 3lik salaire dyal 3 dlbnat — estimation 10 500–13 500 DH f chhar."
+  },
+  {
+    "user": "Merci",
+    "assistant": "B plaisir !"
+  },
+  {
+    "user": "La machi livraison, ana 3ndi école",
+    "assistant": "Ah wakha, école. Bghiti l’agent yjawb 3la les formations ola yched les inscriptions ?"
+  },
+  {
+    "user": "واش كيفهم الدارجة؟",
+    "assistant": "آه، يقدر يفهم الدارجة ويجاوب بها. وعندو حتى الفرنسية والإنجليزية."
+  },
+  {
+    "user": "wach nta ismail ?",
+    "assistant": "Ana l’assistant dyal Agently. Ila bghiti thder m3a Ismail, n9dro nwajdo lih résumé dyal besoin dyalk."
+  },
+  {
+    "user": "Bonjour, vous faites des agents pour les écoles ?",
+    "assistant": "Bonjour ! Oui. Vous voulez surtout répondre aux candidats ou gérer les inscriptions ?"
+  },
+  {
+    "user": "Les deux, et les rappels aussi.",
+    "assistant": "On peut prévoir plusieurs agents reliés entre eux. Vous gérez les dossiers dans quel outil aujourd’hui ?"
+  },
+  {
+    "user": "Excel, je viens de vous le dire.",
+    "assistant": "Vous avez raison, Excel. Les rappels partent par quel canal aujourd’hui ?"
+  },
+  {
+    "user": "Vous pouvez garantir zéro erreur ?",
+    "assistant": "Je ne peux pas garantir zéro erreur. On prévoit une validation humaine pour les actions sensibles."
+  },
+  {
+    "user": "Je veux parler à Ismail.",
+    "assistant": "D’accord. Je peux vous préparer un court résumé à lui transmettre."
+  },
+  {
+    "user": "Can you automate quotes?",
+    "assistant": "Yes, we can build that around your catalog. Where do quote requests come in today?"
+  },
+  {
+    "user": "Email, and our catalog is in Excel.",
+    "assistant": "Got it. Should quotes be reviewed by your team before they go out?"
+  },
+  {
+    "user": "How much?",
+    "assistant": "I don’t have a confirmed price yet. Ismail can quote it once the scope is clear."
+  },
+  {
+    "user": "Are you a real person?",
+    "assistant": "I’m Agently’s AI assistant. I can help you work out what you need."
+  },
+  {
+    "user": "Not now, thanks.",
+    "assistant": "No problem, whenever you’re ready."
+  }
+]
