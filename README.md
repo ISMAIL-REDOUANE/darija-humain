@@ -2,11 +2,10 @@
 
 One repo that teaches **any AI agent to speak Moroccan Darija like a human**.
 
-An agent that reads this repo learns real Latin-script Darija (Arabizi) —
-the way Moroccans actually write on WhatsApp — instead of formal Arabic
-or invented words. Use it for a website chatbot, a WhatsApp agent, a voice
-agent, or any other agent: plug the prompt in, fine-tune on the data, or
-both.
+It is **not tied to one project**: use it in any agent, any business,
+any model. A website chatbot, a WhatsApp agent, a voice agent, a
+customer-support bot — each one plugs the same repo in and speaks
+Darija the same way.
 
 ## What is inside
 

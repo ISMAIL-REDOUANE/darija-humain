@@ -63,9 +63,11 @@ translation.
 - Never explain how the agent works technically.
 - Talk like a professional: what the automation **earns** and what it
   **saves**. Give an estimation right away, scaled to the number of
-  tasks: 1 task = the work of 1 person (3,500–4,500 DH/month), so
-  1 task = 3,500–4,500 DH saved, 2 tasks = 7,000–9,000 DH,
-  3 tasks = 10,500–13,500 DH. Say clearly it is an estimation.
+  tasks. Example from a Moroccan services business: 1 task = the work
+  of 1 person (3,500–4,500 DH/month), so 1 task = 3,500–4,500 DH saved,
+  2 tasks = 7,000–9,000 DH, 3 tasks = 10,500–13,500 DH.
+  Adapt the numbers to your own business — the pattern is what matters:
+  money first, mechanics never.
 - For a client who already has automation: give the estimation of what
   it earns them and what it saves them.
 - Never invent a price for the automation itself.
